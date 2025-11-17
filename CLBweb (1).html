@@ -311,30 +311,30 @@
       <h2>Tham gia cùng chúng tôi</h2>
       <div class="grid cols-2" style="margin-top:12px">
         <div class="card">
-          <h3>Đăng ký thành viên</h3>
-          <form id="join-form" onsubmit="return handleJoin(event)">
-            <div class="row">
-              <input id="name" type="text" placeholder="Họ và tên" required />
-              <input id="email" type="email" placeholder="Email" required />
-            </div>
-            <div style="margin-top:8px">
-              <select id="interest">
-                <option value="">Lĩnh vực quan tâm</option>
-                <option>Thiết kế</option>
-                <option>Công nghệ</option>
-                <option>Khởi nghiệp</option>
-                <option>Marketing</option>
+              <h3>Đăng ký thành viên</h3>
+              <form id="join-form" onsubmit="return handleJoin(event)">
+                <div class="row">
+                  <input id="name" name="name" type="text" placeholder="Họ và tên" required />
+                  <input id="email" name="email" type="email" placeholder="Email" required />
+                </div>
+              <div style="margin-top:8px">
+                <select id="interest" name="interest" required >
+                  <option value="">Lĩnh vực quan tâm</option>
+                  <option value="Thiết kế">Thiết kế</option>
+                  <option value="Công nghệ">Công nghệ</option>
+                  <option value="Khởi nghiệp">Khởi nghiệp</option>
+                  <option value="Marketing">Marketing</option>
               </select>
-            </div>
-            <div style="margin-top:8px">
-              <textarea id="note" placeholder="Giới thiệu ngắn (tùy chọn)"></textarea>
-            </div>
-            <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
-              <button class="btn" type="submit">Gửi đăng ký</button>
-              <div class="small">Chúng tôi sẽ liên hệ trong 3-5 ngày làm việc.</div>
-            </div>
-          </form>
-        </div>
+              </div>
+              <div style="margin-top:8px">
+                <textarea id="note" name="note" placeholder="Giới thiệu ngắn (tùy chọn)"></textarea>
+              </div>
+              <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+                <button class="btn" type="submit">Gửi đăng ký</button>
+                <div class="small">Chúng tôi sẽ liên hệ trong 3-5 ngày làm việc.</div>
+              </div>
+            </form>
+          </div>
 
         <div class="card">
           <h3>Quyền lợi thành viên</h3>
@@ -499,4 +499,5 @@
     });
   </script>
 </body>
+
 </html>
