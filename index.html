@@ -367,9 +367,9 @@
         <div class="card">
           <h3>Gửi tin nhắn</h3>
           <form id="contact-form" onsubmit="return handleContact(event)">
-            <input id="cname" type="text" placeholder="Họ và tên" required />
-            <input id="cemail" type="email" placeholder="Email" required style="margin-top:8px" />
-            <textarea id="cmsg" placeholder="Nội dung" style="margin-top:8px" required></textarea>
+            <input id="cname" name="name" type="text" placeholder="Họ và tên" required />
+            <input id="cemail" name="email" type="email" placeholder="Email" required style="margin-top:8px" />
+            <textarea id="cmsg" name="message" placeholder="Nội dung" style="margin-top:8px" required></textarea>
             <div style="margin-top:10px">
               <button class="btn" type="submit">Gửi</button>
             </div>
